@@ -26,6 +26,15 @@ otazky = [
         },
         "spravna_odpoved": "a",
     },
+    {
+        "otazka": "Co je z nabídky hardware?",
+        "moznosti": {
+            "a": "Klávesnice",
+            "b": "BIOS",
+            "c": "Windows",
+        },
+        "spravna_odpoved": "a",
+    },
 ]
 
 skore = 0
